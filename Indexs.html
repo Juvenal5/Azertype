@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Azertype</title>
+     <link rel="stylesheet" href="style.css">
+    <script src="config.js" defer></script>
+    <script src="script.js" defer></script>
+    <script src="creat.js" defer></script>
+
+</head>
+<body>
+    <center>
+    <header>
+        <h1>AzerType</h1>
+        <h2>L'application pour ecrit plut vite</h2>
+        <h3>Azertype est une application qui permet d'ecrire plut vite</h3>
+    </header>
+    <main>
+    <div class="zoneChoix">
+        <p>Choisisez votre option et tapez la proposition qui s'affiche dans le champ en-dessous</p>
+        <div class="optionsource">
+        <input type="radio" name="optionSource" id="mots" value="1" checked>
+        <label for="mots">Mots</label>
+        <input type="radio" name="optionSource" id="phrases" value="2">
+        <label for="phrases">Phrases</label>
+        </div>
+    </div>
+    <div class="zoneProposition">
+        AzerType
+    </div>
+    <div class="zoneSaisie">
+            <input type="text" id="inputEcriture" name="inputEcriture">
+            <button id="btnValiderMot">Valider</button>
+        </div>
+        <div class="zoneScore">
+            Votre score : <span>0</span>
+        </div>  
+    </main>
+
+    <footer>
+        @Copyright : Digifiz.
+    </footer>
+    </center>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+ @param {number} score : le score de l'utilisateur
+ * @param {number} nbMotsProposes : le nombre de mots proposés à l'utilisateur
+ */1
+
+ * @return {string} : le choix de l'utilisateur, ce choix est nécessairement "mots" ou "phrases
+ */2
+
+
+<body>
+  const motApplication = "Aujourd'hui"
+let motUtilisateur = prompt("Entré un mot : " + motApplication)
+3
+
+switch (motUtilisateur) {
+    case motApplication:
+        console.log("Bravo !")
+        break
+    case "Gredin":
+        console.log("Restez correct !")
+        break
+    case "Mécréant":
+        console.log("Restez correct !")
+        break
+    case "Vilain":
+        console.log("Soyez gentil !")
+        break
+    default:
+        console.log("Vous avez fait une erreur de frappe.")
+}
+
+    
+</body>
+</html>
+let mot = prompt("ecrivez ok")
+while(mot !== "ok"){
+    mot = prompt("ecrivez ok")  
+}
+    console.log("vous avez ecrire le mot ok")
+
+    
+const listeMote = ["Memoire", "Telephone", "Ordinateur"]
+const listephrase = ["pas de panique", "la vie, l'univers et le reste" , "merci pour le poisson"]
+let score = 0
+
+let choix = prompt("Veillez choisir la liste: mote ou phrase")
+while (choix !== "mote" && choix !== "phrase") {
+    choix = prompt("Veillez choisir la liste: mote ou phrase")
+}
+if(choix === "mote"){
+   for( let i = 0; i< listeMote.length; i++ ){
+       let motUtilisateur = prompt("Entre un mote : ", listeMote[i])
+       if (motUtilisateur === listeMote[i]){
+        score++
+       }   
+   }
+   console.log("votrez score est de" + score + "sur"  + listeMote.length )
+}else {
+    for( let i = 0; i< listephrase.length; i++ ){
+       let motUtilisateur = prompt("Entre un mote : ", listephrase[i])
+       if (motUtilisateur === listephrase [i]){
+        score++
+         }   
+    }
+    console.log("votrez score est de" + score + "sur"  + listephrase.lengthç)
+}
